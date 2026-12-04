@@ -77,7 +77,8 @@
         "vurguBg": "var(--mx-site-primary-contrast, #ffffff)",
         "vurguText": "var(--mx-site-primary, #2563eb)",
         "logoH": "44px",
-        "bgcolor": "var(--mx-site-primary, #2563eb)"
+        "bgcolor": "var(--mx-site-primary, #2563eb)",
+        "logoimg": ""
       },
       "version": "1.0.0",
       "icon": "branding_watermark",
@@ -2005,7 +2006,7 @@
       "category": "contact",
       "id": "k9ct01",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "name": {
           "tr": "Bize ulaşın",
           "en": "Contact us",
@@ -3742,7 +3743,7 @@
       "name": "Değer Numara Şerit — dev çerçeve numaralı satırlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -3860,7 +3861,7 @@
       "name": "Değer Numara Şerit — dev çerçeve numaralı satırlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -4004,7 +4005,7 @@
       "name": "Zaman Yılan — kıvrılarak ilerleyen yol",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -4161,7 +4162,7 @@
       "local": "body",
       "desing": {
         "img": "haber-gazete.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Şehir Gündemi",
           "en": "Şehir Gündemi",
@@ -4316,6 +4317,29 @@
           "tr": "{i} / {n}",
           "en": "{i} / {n}",
           "ar": "{i} من {n}"
+        },
+        "cats": [
+          {
+            "id": "sehir",
+            "name": {
+              "tr": "Şehir",
+              "en": "City",
+              "ar": "المدينة"
+            }
+          },
+          {
+            "id": "haberodasi",
+            "name": {
+              "tr": "Haber odası",
+              "en": "Newsroom",
+              "ar": "غرفة الأخبار"
+            }
+          }
+        ],
+        "columns": {
+          "d": 3,
+          "t": 3,
+          "m": 2
         }
       },
       "data": [
@@ -5317,7 +5341,7 @@
       "name": "Sayfa Koyu Bant — eğik kesimli koyu başlık bandı ve hap menü",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
